@@ -1,3 +1,7 @@
-# Clear Forward History
+# chrome-extensions
 
-I have gotten used to clicking mouse 4 to focus on a different window but on Windows this will perform the "go forward" action so if I'm on a chrome tab but have gone back, I want to be able to clear the forward navigation to prevent this.
+This is a series of chrome extensions.
+
+- **clear-forward-history**: button that deletes any forward history so you can no longer navigate "forward" in the history stack.
+- **jira-copy-branch**: button in jira that copies a kebab-case git branch name based on the ticket name.
+- **rigged-google-flip**: rig a google coin flip to always land on a specified side.

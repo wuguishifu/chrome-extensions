@@ -1,0 +1,50 @@
+<!doctype html>
+<html>
+  <head>
+    <meta charset="utf-8" />
+    <style>
+      body {
+        font: 13px/1.4 -apple-system, BlinkMacSystemFont, "Segoe UI", sans-serif;
+        margin: 0;
+        padding: 12px;
+        min-width: 340px;
+      }
+      .branch {
+        font-family: ui-monospace, SFMono-Regular, Menlo, monospace;
+        background: #f4f5f7;
+        border: 1px solid #dfe1e6;
+        border-radius: 4px;
+        padding: 8px;
+        word-break: break-all;
+        user-select: all;
+      }
+      .row {
+        display: flex;
+        gap: 8px;
+        align-items: center;
+        margin-top: 8px;
+      }
+      button {
+        padding: 6px 12px;
+        cursor: pointer;
+        border-radius: 4px;
+        border: 1px solid #dfe1e6;
+        background: #0052cc;
+        color: white;
+        font-weight: 500;
+      }
+      button:hover { background: #0747a6; }
+      button:disabled { background: #a5adba; cursor: not-allowed; }
+      .status { color: #36b37e; font-size: 12px; }
+      .error { color: #de350b; }
+    </style>
+  </head>
+  <body>
+    <div id="branch" class="branch">…</div>
+    <div class="row">
+      <button id="copy">Copy Branch Name</button>
+      <span id="status" class="status"></span>
+    </div>
+    <script src="popup.js"></script>
+  </body>
+</html>
