@@ -1,0 +1,31 @@
+{
+  "manifest_version": 3,
+  "name": "Instagram Profile Picture Downloader",
+  "version": "1.0.0",
+  "description": "Adds a button to Instagram profile pages that downloads the user's HD profile picture.",
+  "permissions": [
+    "downloads"
+  ],
+  "host_permissions": [
+    "https://www.instagram.com/*"
+  ],
+  "background": {
+    "service_worker": "background.js"
+  },
+  "content_scripts": [
+    {
+      "matches": [
+        "https://www.instagram.com/*"
+      ],
+      "js": [
+        "content.js"
+      ],
+      "run_at": "document_idle"
+    }
+  ],
+  "icons": {
+    "16": "icons/icon16.png",
+    "48": "icons/icon48.png",
+    "128": "icons/icon128.png"
+  }
+}
